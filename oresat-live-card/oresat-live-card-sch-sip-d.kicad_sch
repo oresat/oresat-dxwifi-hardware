@@ -6,7 +6,7 @@
 	(paper "B")
 	(title_block
 		(title "Oresat Live Card")
-		(date "2026-12-01")
+		(date "2026-12-07")
 		(rev "2.1")
 		(company "Portland State Aerospace Society")
 	)
@@ -7863,6 +7863,16 @@
 		)
 		(uuid "276d7aed-14b3-466e-b2f4-0270935e32b4")
 	)
+	(text "Boot uSD\n"
+		(exclude_from_sim no)
+		(at 305.054 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2adb29c3-85a8-4557-9744-81e5aa8d477b")
+	)
 	(text "0"
 		(exclude_from_sim no)
 		(at 203.2 142.24 0)
@@ -9311,7 +9321,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "oresat-live-card:ARRAY_EXBA-M"
+		(property "Footprint" "oresat-passives:Panasonic_Resistor_Array_EXBA10"
 			(at 257.81 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -10347,7 +10357,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "oresat-live-card:ARRAY_EXBA-M"
+		(property "Footprint" "oresat-passives:Panasonic_Resistor_Array_EXBA10"
 			(at 234.95 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10573,7 +10583,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "oresat-live-card:ARRAY_EXBA-M"
+		(property "Footprint" "oresat-passives:Panasonic_Resistor_Array_EXBA10"
 			(at 260.35 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -10695,10 +10705,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
+		(in_pos_files no)
+		(dnp no)
 		(uuid "72e34045-3f27-4424-9d44-d25a58dad7d9")
 		(property "Reference" "J3"
 			(at 297.18 123.19 0)
@@ -10711,8 +10721,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
-			(at 297.18 130.81 0)
+		(property "Value" "1.27mm Jumper"
+			(at 293.37 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10722,7 +10732,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_1.27mm:PinHeader_1x02_P1.27mm_Vertical"
 			(at 298.45 125.73 0)
 			(hide yes)
 			(show_name no)

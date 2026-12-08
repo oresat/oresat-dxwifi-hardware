@@ -6,7 +6,7 @@
 	(paper "B")
 	(title_block
 		(title "Oresat Live Card")
-		(date "2026-12-01")
+		(date "2026-12-07")
 		(rev "2.1")
 		(company "Portland State Aerospace Society")
 	)
@@ -14226,6 +14226,26 @@
 		)
 		(uuid "ffff730a-0f1c-4ef7-ac5d-745b6a322177")
 	)
+	(label "EMMC_D5"
+		(at 224.7796 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "311175f7-0ea0-4c52-83b2-1332f58c085b")
+	)
+	(label "EMMC_SCK"
+		(at 224.7796 158.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38d96a3b-7aae-495d-8cad-ae1ecc1f0cd0")
+	)
 	(label "CAN1_RXD"
 		(at 146.05 123.19 0)
 		(effects
@@ -14236,6 +14256,56 @@
 		)
 		(uuid "6dea988e-7a0b-4363-9427-889feef014e1")
 	)
+	(label "EMMC_D1"
+		(at 224.7796 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d43fc68-4ead-434b-b7c0-13045ae32dd9")
+	)
+	(label "EMMC_RST"
+		(at 224.7796 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "87ac4e9b-93a3-454d-8663-4dd2a3901d62")
+	)
+	(label "EMMC_D7"
+		(at 224.7796 186.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "afc70082-2913-42e6-ad05-16786fac1961")
+	)
+	(label "EMMC_D2"
+		(at 224.7796 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd70238a-e5c2-4e8a-b478-a3a6a1ab05ec")
+	)
+	(label "EMMC_D3"
+		(at 224.7796 176.53 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c225189e-8009-4791-82ee-c1bbdd4f20f1")
+	)
 	(label "CAN1_TXD"
 		(at 146.05 125.73 0)
 		(effects
@@ -14245,6 +14315,46 @@
 			(justify left bottom)
 		)
 		(uuid "d10cf425-875b-4687-b11c-e16b8cf3fd47")
+	)
+	(label "EMMC_D0"
+		(at 224.7796 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d6ace0ed-8458-45e9-9bb8-fbc217b6b297")
+	)
+	(label "EMMC_D4"
+		(at 224.7796 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dea9ffa3-8eed-4505-9a74-955642c18063")
+	)
+	(label "EMMC_CMD"
+		(at 224.7796 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f90925a8-4696-44c7-98c3-f0b82673a58e")
+	)
+	(label "EMMC_D6"
+		(at 224.7796 184.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff736fd2-11fe-4ea8-ac06-07606002a92d")
 	)
 	(hierarchical_label "UART0_RX"
 		(shape input)
@@ -16290,7 +16400,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "oresat-live-card:LED-0603"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 279.4 102.87 90)
 			(hide yes)
 			(show_name no)
@@ -16437,7 +16547,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 265.43 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -16812,7 +16922,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 265.43 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -16926,7 +17036,7 @@
 				(justify right top)
 			)
 		)
-		(property "Footprint" "oresat-live-card:ARRAY_EXBA-M"
+		(property "Footprint" "oresat-passives:Panasonic_Resistor_Array_EXBA10"
 			(at 88.9 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -17211,7 +17321,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 265.43 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -17661,7 +17771,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 265.43 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -18343,7 +18453,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "oresat-live-card:LED-0603"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 279.4 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -18479,7 +18589,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "oresat-live-card:ARRAY_EXBA-M"
+		(property "Footprint" "oresat-passives:Panasonic_Resistor_Array_EXBA10"
 			(at 254 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -18629,7 +18739,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "oresat-live-card:LED-0603"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 279.4 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -18890,7 +19000,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "oresat-live-card:ARRAY_EXBA-M"
+		(property "Footprint" "oresat-passives:Panasonic_Resistor_Array_EXBA10"
 			(at 274.32 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -19334,7 +19444,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "oresat-live-card:LED-0603"
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 279.4 110.49 90)
 			(hide yes)
 			(show_name no)
