@@ -5399,17 +5399,6 @@
 		)
 		(uuid "12e763a1-76ce-4751-a7b8-33ba2891fe5e")
 	)
-	(text "Circuit breaker switch\nwith ~10 ms soft start"
-		(exclude_from_sim no)
-		(at 345.44 29.21 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "20764e95-e3f5-4d51-b012-0062051debe9")
-	)
 	(text "VPD\n"
 		(exclude_from_sim no)
 		(at 62.23 104.14 0)
@@ -5432,9 +5421,9 @@
 		)
 		(uuid "31e2126f-0792-4973-bc05-8255c651024b")
 	)
-	(text "R50 and R51 divider gives us about 1.8A @ 6V.\nMore acccurate numbers will come after real world measurements."
+	(text "Trips at 1.97 A"
 		(exclude_from_sim no)
-		(at 267.97 27.94 0)
+		(at 269.24 25.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5539,7 +5528,7 @@
 	)
 	(text "0805"
 		(exclude_from_sim no)
-		(at 221.742 48.514 0)
+		(at 225.552 48.514 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5625,17 +5614,6 @@
 			(justify left bottom)
 		)
 		(uuid "a6febf37-b656-4569-9bb8-b058dd0cb24a")
-	)
-	(text "IO0 is open-drain.\nPull-up resistor and optional GND jumper \non page 4"
-		(exclude_from_sim no)
-		(at 129.54 115.57 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa3930ef-458f-4d82-8c17-9539fcab8724")
 	)
 	(text "VPD\n"
 		(exclude_from_sim no)
@@ -5843,6 +5821,12 @@
 		(uuid "2df16705-55dc-49ce-95ad-63dcc86a27ec")
 	)
 	(junction
+		(at 223.52 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "316cdf76-a453-418c-9629-9153a88e30f3")
+	)
+	(junction
 		(at 251.46 217.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5885,6 +5869,12 @@
 		(uuid "43de97d4-5b28-40d6-b51c-e5bc2f9e32cf")
 	)
 	(junction
+		(at 219.71 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43ed7903-3aac-4b3c-b85d-331c4f445f13")
+	)
+	(junction
 		(at 93.98 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5897,7 +5887,7 @@
 		(uuid "4ccf651d-4f82-4be6-8123-1461dcc132da")
 	)
 	(junction
-		(at 219.71 39.37)
+		(at 223.52 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4dafa01a-7846-4786-9295-cb49fa143292")
@@ -5919,6 +5909,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51ac7182-aea3-4a52-b4f3-f7b8fb66f244")
+	)
+	(junction
+		(at 156.21 142.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51af25d8-094a-4915-90fe-3e76fc373c4e")
+	)
+	(junction
+		(at 337.82 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52848794-4645-494c-9b94-2cb098dafea0")
 	)
 	(junction
 		(at 81.28 104.14)
@@ -6041,6 +6043,12 @@
 		(uuid "7cd5b295-587a-493a-a0fc-bba7e35c010b")
 	)
 	(junction
+		(at 160.02 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e6ba012-674e-4055-8f51-7fd422f72901")
+	)
+	(junction
 		(at 288.29 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6143,6 +6151,12 @@
 		(uuid "aac4ecd1-f549-4397-aa9c-927fa8a4ba68")
 	)
 	(junction
+		(at 345.44 49.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af0046d3-efc1-4743-9bbd-4031691d9aff")
+	)
+	(junction
 		(at 312.42 257.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6203,7 +6217,7 @@
 		(uuid "c9c2fe48-63c7-4ba9-b178-5b3927d28ab5")
 	)
 	(junction
-		(at 179.07 161.29)
+		(at 184.15 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d374019f-1ab2-4502-8765-3fbe642b59d6")
@@ -6460,6 +6474,26 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 48.26) (xy 223.52 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba1ca08-f21a-41da-9ba5-b4bf07fa0c8c")
+	)
+	(wire
+		(pts
+			(xy 337.82 49.53) (xy 345.44 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bc88155-95bc-4435-8aee-f92abaf7038b")
+	)
+	(wire
+		(pts
 			(xy 368.3 39.37) (xy 368.3 41.91)
 		)
 		(stroke
@@ -6480,7 +6514,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 161.29) (xy 214.63 161.29)
+			(xy 184.15 161.29) (xy 214.63 161.29)
 		)
 		(stroke
 			(width 0)
@@ -6510,7 +6544,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 167.64) (xy 179.07 168.91)
+			(xy 184.15 167.64) (xy 184.15 168.91)
 		)
 		(stroke
 			(width 0)
@@ -6710,7 +6744,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 135.89) (xy 179.07 135.89)
+			(xy 147.32 135.89) (xy 184.15 135.89)
 		)
 		(stroke
 			(width 0)
@@ -6730,6 +6764,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 39.37) (xy 223.52 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e621138-5420-46bc-82bf-20f5dba15d70")
+	)
+	(wire
+		(pts
 			(xy 100.33 176.53) (xy 100.33 179.07)
 		)
 		(stroke
@@ -6737,6 +6781,16 @@
 			(type default)
 		)
 		(uuid "1f112bd7-60cb-4fb4-902c-d33fdb80dc23")
+	)
+	(wire
+		(pts
+			(xy 165.1 130.81) (xy 184.15 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f7c7bcb-79b2-45d4-be77-2be132a5e97a")
 	)
 	(wire
 		(pts
@@ -6797,6 +6851,16 @@
 			(type default)
 		)
 		(uuid "259d9256-7614-4edc-81a0-555cbb4d5300")
+	)
+	(wire
+		(pts
+			(xy 337.82 46.99) (xy 337.82 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25ea4ebc-69ed-429a-955e-df5a54b61b47")
 	)
 	(wire
 		(pts
@@ -6897,6 +6961,16 @@
 			(type default)
 		)
 		(uuid "2dc6283f-f4ae-4440-a33f-618e80a4c946")
+	)
+	(wire
+		(pts
+			(xy 337.82 39.37) (xy 337.82 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2de08147-e4f7-43ba-83ac-e96072d8704e")
 	)
 	(wire
 		(pts
@@ -7060,6 +7134,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 149.86) (xy 160.02 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aa5b2d8-9ccd-402a-bd92-0cdf239f358c")
+	)
+	(wire
+		(pts
 			(xy 246.38 224.79) (xy 246.38 227.33)
 		)
 		(stroke
@@ -7160,7 +7244,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 39.37) (xy 278.13 39.37)
+			(xy 223.52 39.37) (xy 278.13 39.37)
 		)
 		(stroke
 			(width 0)
@@ -7237,6 +7321,26 @@
 			(type default)
 		)
 		(uuid "4994ebbb-fec4-4ec6-acc6-6f2268a87ce2")
+	)
+	(wire
+		(pts
+			(xy 156.21 143.51) (xy 156.21 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a9cac0d-7e36-495e-8d0e-a7c9ac2f45fe")
+	)
+	(wire
+		(pts
+			(xy 156.21 148.59) (xy 156.21 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4afb6078-75bb-4181-badf-16023a4c9cb1")
 	)
 	(wire
 		(pts
@@ -7660,6 +7764,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 46.99) (xy 219.71 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "658e8203-1d57-4d8a-b05f-766bdb2b4a82")
+	)
+	(wire
+		(pts
 			(xy 66.04 69.85) (xy 81.28 69.85)
 		)
 		(stroke
@@ -7717,16 +7831,6 @@
 			(type default)
 		)
 		(uuid "6a242952-04af-4205-a1ed-96bc8210fede")
-	)
-	(polyline
-		(pts
-			(xy 374.65 63.5) (xy 374.65 22.86)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "6b4f0912-3a29-46e1-ad66-6343a6d30d5c")
 	)
 	(wire
 		(pts
@@ -7847,6 +7951,16 @@
 			(type default)
 		)
 		(uuid "74147cd6-fc81-4c5c-ab5f-36006c36183c")
+	)
+	(wire
+		(pts
+			(xy 156.21 130.81) (xy 156.21 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "745f37b4-136c-4f6b-a4d1-5095f4781f00")
 	)
 	(wire
 		(pts
@@ -8030,7 +8144,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 135.89) (xy 179.07 161.29)
+			(xy 184.15 135.89) (xy 184.15 161.29)
 		)
 		(stroke
 			(width 0)
@@ -8190,7 +8304,7 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 39.37) (xy 345.44 39.37)
+			(xy 288.29 39.37) (xy 337.82 39.37)
 		)
 		(stroke
 			(width 0)
@@ -8227,16 +8341,6 @@
 			(type default)
 		)
 		(uuid "91e7f92d-1c32-4e2c-b40e-6e4bbcf660a0")
-	)
-	(polyline
-		(pts
-			(xy 339.09 63.5) (xy 374.65 63.5)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "91f640db-3cd4-437f-abc5-257ff343b4e2")
 	)
 	(wire
 		(pts
@@ -8450,6 +8554,16 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 39.37) (xy 345.44 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b357ddb-c8ea-41b1-a6a0-84cf413184e2")
+	)
+	(wire
+		(pts
 			(xy 189.23 76.2) (xy 189.23 105.41)
 		)
 		(stroke
@@ -8487,6 +8601,16 @@
 			(type default)
 		)
 		(uuid "9ed7577d-be12-46d0-99d3-00f13f23bae4")
+	)
+	(wire
+		(pts
+			(xy 223.52 48.26) (xy 223.52 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9edfbc6e-6bce-48a3-9830-dab091e5aba7")
 	)
 	(wire
 		(pts
@@ -8540,6 +8664,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 149.86) (xy 160.02 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1aca378-adb0-428a-a0ab-b8c6bf8c1063")
+	)
+	(wire
+		(pts
 			(xy 125.73 207.01) (xy 130.81 207.01)
 		)
 		(stroke
@@ -8590,6 +8724,16 @@
 	)
 	(wire
 		(pts
+			(xy 219.71 39.37) (xy 219.71 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a54bea07-1acf-4c1c-ae4f-a817b7c75d9f")
+	)
+	(wire
+		(pts
 			(xy 256.54 224.79) (xy 256.54 227.33)
 		)
 		(stroke
@@ -8610,7 +8754,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 130.81) (xy 152.4 130.81)
+			(xy 147.32 130.81) (xy 156.21 130.81)
 		)
 		(stroke
 			(width 0)
@@ -8730,16 +8874,6 @@
 	)
 	(wire
 		(pts
-			(xy 345.44 49.53) (xy 350.52 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af5dde83-76da-4eed-897d-dc2c16f340e1")
-	)
-	(wire
-		(pts
 			(xy 350.52 39.37) (xy 353.06 39.37)
 		)
 		(stroke
@@ -8810,6 +8944,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 137.16) (xy 165.1 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1684874-7905-4a29-9b4f-166a6970810f")
+	)
+	(wire
+		(pts
 			(xy 77.47 153.67) (xy 77.47 130.81)
 		)
 		(stroke
@@ -8867,6 +9011,16 @@
 			(type default)
 		)
 		(uuid "b59b7b80-5d2c-43e1-9134-8af89906343f")
+	)
+	(wire
+		(pts
+			(xy 160.02 149.86) (xy 165.1 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5ac0620-40ef-4fbb-9621-430d4360a7bc")
 	)
 	(wire
 		(pts
@@ -9027,6 +9181,16 @@
 			(type default)
 		)
 		(uuid "bdc7cc6c-e4df-4d6e-85d7-7de688953979")
+	)
+	(wire
+		(pts
+			(xy 156.21 142.24) (xy 157.48 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be68f902-4479-470d-9398-beae3df06c21")
 	)
 	(wire
 		(pts
@@ -9320,7 +9484,7 @@
 	)
 	(wire
 		(pts
-			(xy 179.07 161.29) (xy 179.07 162.56)
+			(xy 184.15 161.29) (xy 184.15 162.56)
 		)
 		(stroke
 			(width 0)
@@ -9337,6 +9501,16 @@
 			(type default)
 		)
 		(uuid "d4b866a3-82ca-44d8-ac1f-e0f57cc03066")
+	)
+	(wire
+		(pts
+			(xy 345.44 49.53) (xy 350.52 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d517529b-f26c-49b7-94e1-f0c306de1329")
 	)
 	(wire
 		(pts
@@ -9490,7 +9664,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 46.99) (xy 219.71 49.53)
+			(xy 223.52 46.99) (xy 223.52 48.26)
 		)
 		(stroke
 			(width 0)
@@ -9660,7 +9834,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 41.91) (xy 219.71 39.37)
+			(xy 223.52 41.91) (xy 223.52 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9717,6 +9891,16 @@
 			(type default)
 		)
 		(uuid "ed180488-3f00-4638-a59e-a427f3bfea36")
+	)
+	(wire
+		(pts
+			(xy 165.1 149.86) (xy 165.1 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed1ec8d3-6434-4796-aba5-c0d71356d997")
 	)
 	(wire
 		(pts
@@ -9837,26 +10021,6 @@
 			(type default)
 		)
 		(uuid "f49efa2e-4dcc-4712-9a09-6bc83c50ecfd")
-	)
-	(polyline
-		(pts
-			(xy 339.09 22.86) (xy 339.09 63.5)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "f4f7fe48-a029-4ebd-8976-09b6a3cce4ae")
-	)
-	(polyline
-		(pts
-			(xy 339.09 22.86) (xy 374.65 22.86)
-		)
-		(stroke
-			(width 0)
-			(type dash)
-		)
-		(uuid "f5618314-9832-4ea5-b490-4c832da9c6ac")
 	)
 	(wire
 		(pts
@@ -10200,7 +10364,7 @@
 	)
 	(hierarchical_label "SYSBOOT2"
 		(shape output)
-		(at 152.4 130.81 0)
+		(at 184.15 130.81 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10379,6 +10543,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 389.89 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f76e7398-8612-4379-9773-2d7ddedb539c")
 		)
@@ -10501,6 +10676,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 110.49 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02431369-cb58-4f7e-be10-59d278a08290")
 		)
@@ -10584,6 +10770,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 265.43 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 265.43 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -10793,6 +10990,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 302.26 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7826b272-82e3-4ad8-a0a9-e6046b0bf964")
 		)
@@ -10906,6 +11114,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 359.41 224.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 359.41 224.79 90)
 			(hide yes)
 			(show_name no)
@@ -11196,6 +11415,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 184.15 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dd1c4aad-5397-4198-bfd8-0ebb916db0d4")
 		)
@@ -11321,6 +11551,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 189.23 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "efeec5a0-dbab-4cee-92dc-a764fe254bfb")
 		)
@@ -11403,6 +11644,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 229.87 125.73 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 229.87 125.73 90)
 			(hide yes)
 			(show_name no)
@@ -11526,6 +11778,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 86.36 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 86.36 237.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11737,6 +12000,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 63.5 179.07 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "55dd29f1-bccc-4732-8255-1b2bf39caed5")
 		)
@@ -11939,6 +12213,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 252.73 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "964d44d3-3d3b-41e8-bd27-b5ac52c5af60")
 		)
@@ -12054,6 +12339,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 336.55 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 336.55 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12182,6 +12478,17 @@
 			)
 		)
 		(property "MPN" "DMP2110UVTQ-7"
+			(at 80.01 222.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 80.01 222.25 90)
 			(hide yes)
 			(show_name no)
@@ -12333,6 +12640,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Distributor" ""
+			(at 199.39 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "44b72eaa-0461-4ac9-8a33-4c004c6e7b3b")
 		)
@@ -12452,6 +12770,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 49.53 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 49.53 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12663,6 +12992,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 194.31 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fa24c06c-0454-45fd-b266-03bcb3340958")
 		)
@@ -12687,7 +13027,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "1f851d87-eb79-4a4d-8afa-12152b393298")
 		(property "Reference" "R95"
 			(at 363.474 53.086 90)
@@ -12779,6 +13119,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 363.22 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 363.22 49.53 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12904,6 +13255,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 260.35 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 260.35 64.77 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13336,6 +13698,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 50.8 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 50.8 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -13779,6 +14152,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 316.23 219.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc1c7a52-72be-4c84-a31b-3a876869791a")
 		)
@@ -13894,6 +14278,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 66.04 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 66.04 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -14106,6 +14501,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 63.5 219.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f001b544-840e-4b40-bbd4-c496a447305f")
 		)
@@ -14308,6 +14714,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 274.32 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b83e77ec-7d1d-42b4-b7ab-47e39333ce06")
 		)
@@ -14479,6 +14896,142 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 219.71 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42b70919-76fc-40e6-a5bf-01847d849249")
+		(property "Reference" "C101"
+			(at 216.916 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "100n"
+			(at 216.916 46.228 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/download/specsheet/C0603C104K5RACAUTO"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 50V Ceramic Capacitor X7R 0603 (1608 Metric)"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACAUTO"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "399-6856-1-ND"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "KEMET"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 219.71 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "284087b0-547d-432f-8303-87aac9158a62")
+		)
+		(pin "2"
+			(uuid "877e51f8-9488-47cc-8c4e-5209e80036db")
+		)
+		(instances
+			(project "oresat-live-card"
+				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
+					(reference "C101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 184.15 234.95 0)
 		(unit 1)
@@ -14632,6 +15185,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 302.26 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "907fb0e1-3c08-4f55-afe5-5a365178ecba")
 		)
@@ -14721,6 +15285,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 147.32 133.35 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "551aa33e-8fce-4df0-8ea8-a02751641c27")
 		)
@@ -14728,6 +15303,142 @@
 			(project "oresat-live-card"
 				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
 					(reference "TP31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 156.21 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45ca04b7-a6c2-421e-a7bd-8da9954d3998")
+		(property "Reference" "R98"
+			(at 151.13 143.764 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right top)
+			)
+		)
+		(property "Value" "10k"
+			(at 153.162 143.764 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right top)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RMCF0603FT10K0"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "RMCF0603FT10K0CT-ND"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "Stackpole Electronics"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 156.21 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 156.21 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e4a1e40a-cc17-4daf-a771-e77ebccbaa9e")
+		)
+		(pin "2"
+			(uuid "5f59f4c0-f495-4936-b0c2-fc36a62a7ba5")
+		)
+		(instances
+			(project "oresat-live-card"
+				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -14747,7 +15458,7 @@
 		(dnp no)
 		(uuid "49d25ec0-930e-4e29-9794-092da1cdaf46")
 		(property "Reference" "Q5"
-			(at 351.79 34.29 90)
+			(at 360.426 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14758,7 +15469,7 @@
 			)
 		)
 		(property "Value" "DMPH2040UVTQ-7"
-			(at 349.25 35.56 90)
+			(at 365.252 36.576 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14850,6 +15561,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Distributor" ""
+			(at 358.14 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -14979,6 +15701,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 369.57 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 369.57 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -15181,6 +15914,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 350.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 350.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -15438,6 +16182,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 279.4 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1ce51e0-da1a-43bf-a6f8-44191ccfdb7a")
 		)
@@ -15550,6 +16305,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 397.51 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 397.51 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -15685,6 +16451,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 201.93 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed42f6e4-d4bc-4e53-8e2c-d056fee1ae9b")
 		)
@@ -15810,6 +16587,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 195.58 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a1773bb7-4046-44d6-98e1-744d5ae1e415")
 		)
@@ -15925,6 +16713,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 55.88 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 55.88 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -16063,6 +16862,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 397.51 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 397.51 58.42 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16231,6 +17041,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 147.32 120.65 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 147.32 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -16562,6 +17383,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 147.32 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "755a5b32-35a6-4c08-9bea-8d6e56303577")
 		)
@@ -16677,6 +17509,17 @@
 			)
 		)
 		(property "MPN" "DMP2110UVTQ-7"
+			(at 80.01 181.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 80.01 181.61 90)
 			(hide yes)
 			(show_name no)
@@ -16814,6 +17657,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 86.36 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 86.36 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17034,6 +17888,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Distributor" ""
+			(at 207.01 41.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8620991b-53a1-42b2-ba32-90b561639528")
 		)
@@ -17073,7 +17938,7 @@
 		(dnp no)
 		(uuid "60e12f81-2242-4ffe-9269-a98b99d9e31a")
 		(property "Reference" "R47"
-			(at 322.834 54.102 90)
+			(at 323.088 55.118 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17084,7 +17949,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 322.58 55.88 90)
+			(at 322.834 56.896 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17162,6 +18027,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 321.31 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 321.31 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17253,6 +18129,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 331.47 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 331.47 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -17375,6 +18262,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 50.8 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 50.8 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -17566,7 +18464,7 @@
 		(dnp no)
 		(uuid "666a3844-26b7-4925-8ca4-1f2a7ed612d2")
 		(property "Reference" "R50"
-			(at 330.708 46.482 90)
+			(at 327.914 46.736 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17577,7 +18475,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 330.454 48.768 90)
+			(at 327.66 49.022 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17655,6 +18553,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 326.39 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 326.39 52.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17800,6 +18709,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 205.74 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bc22d8b0-9038-410d-b0a4-ef6584a2010c")
 		)
@@ -17882,6 +18802,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 147.32 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 147.32 135.89 90)
 			(hide yes)
 			(show_name no)
@@ -18014,6 +18945,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 297.18 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d286d90a-512d-49da-a97d-3ce2503f6fc8")
 		)
@@ -18128,6 +19070,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 232.41 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 232.41 217.17 90)
 			(hide yes)
 			(show_name no)
@@ -18263,6 +19216,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 246.38 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6bda959-1fe7-4a3e-83cc-abfbb17108d3")
 		)
@@ -18388,6 +19352,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 66.04 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9690098a-fead-48aa-80db-0f5732a0446e")
 		)
@@ -18503,6 +19478,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 283.21 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 283.21 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -18760,6 +19746,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 111.76 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b2757557-3ddf-404b-9f84-4d32f7b5e91e")
 		)
@@ -18974,6 +19971,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 307.34 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4207445a-db15-4ec8-8dbd-52ffc51f879f")
 		)
@@ -19053,6 +20061,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 307.34 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 307.34 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -19306,6 +20325,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 92.71 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "daafb95b-da16-444b-ad2b-027780c410c6")
 		)
@@ -19474,6 +20504,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 397.51 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cae643c3-c9e1-42c4-9ae9-787891b36580")
 		)
@@ -19598,6 +20639,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left bottom)
+			)
+		)
+		(property "Distributor" ""
+			(at 377.19 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -19740,6 +20792,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 392.43 229.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65187538-cc82-42b1-8bae-e0b99300a961")
 		)
@@ -19854,6 +20917,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 349.25 217.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 349.25 217.17 90)
 			(hide yes)
 			(show_name no)
@@ -19989,6 +21063,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 110.49 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a986cef8-6a74-404b-b0df-eed830b11554")
 		)
@@ -20006,7 +21091,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 179.07 168.91 0)
+		(at 184.15 168.91 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20016,7 +21101,7 @@
 		(dnp no)
 		(uuid "80ae545b-6177-498a-878d-2ecbc87c92c2")
 		(property "Reference" "#PWR052"
-			(at 179.07 175.26 0)
+			(at 184.15 175.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20027,7 +21112,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 179.07 172.72 0)
+			(at 184.15 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20037,7 +21122,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 179.07 168.91 0)
+			(at 184.15 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20048,7 +21133,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 168.91 0)
+			(at 184.15 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20059,7 +21144,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 179.07 168.91 0)
+			(at 184.15 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20181,6 +21266,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 374.65 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 374.65 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -20393,6 +21489,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 125.73 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a7ca8ead-0ab1-4fb3-ac63-4b45d0746291")
 		)
@@ -20527,6 +21634,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 392.43 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c1d1e748-fbde-4adb-8e95-094ba3a268b4")
 		)
@@ -20642,6 +21760,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 252.73 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 252.73 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -20854,6 +21983,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 379.73 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "19d3a81c-7409-4a4b-9541-1a46515a897e")
 		)
@@ -20981,6 +22121,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 274.32 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 274.32 233.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21182,6 +22333,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 261.62 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 261.62 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -21394,6 +22556,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 179.07 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "510db8e1-850c-455e-85a1-f811f483d619")
 		)
@@ -21553,6 +22726,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 317.5 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 317.5 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -21764,6 +22948,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 229.87 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "397ac91d-280a-4afb-8b64-d215e59a65dd")
 		)
@@ -21879,6 +23074,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 334.01 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 334.01 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -22169,6 +23375,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 237.49 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a234793c-c35f-466f-9740-5acc719312fb")
 		)
@@ -22294,6 +23511,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 326.39 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74cd7f21-eccc-4136-b027-f1c30a6aee3a")
 		)
@@ -22319,7 +23547,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9a458a39-0ba8-46d5-b5d3-6a48a3853578")
 		(property "Reference" "C85"
 			(at 366.014 42.164 0)
@@ -22420,6 +23648,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 368.3 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7aa956df-4c32-401f-9e82-b56b6e780682")
 		)
@@ -22430,6 +23669,149 @@
 			(project "oresat-live-card"
 				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
 					(reference "C85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:Q_NMOS_GSD")
+		(at 162.56 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9aee44ef-ce7b-4739-bb7f-40c2c31660a8")
+		(property "Reference" "Q7"
+			(at 166.116 146.304 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DMN2050LQ-7"
+			(at 166.116 148.336 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/DMN2050LQ.pdf"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-Channel 20 V 5.9A (Ta) 1.4W Surface Mount SOT-23-3"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "DPN" "31-DMN2050LQ-7CT-ND"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MFR" "Diodes Incorporated"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "MPN" "DMN2050LQ-7"
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Distributor" ""
+			(at 162.56 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8691eaaa-2572-4ceb-8dc0-bf983674a92b")
+		)
+		(pin "2"
+			(uuid "03053f83-e2de-4bd0-83ca-c393712b167e")
+		)
+		(pin "3"
+			(uuid "e99b6fb8-abdc-402a-8178-132736b07de2")
+		)
+		(instances
+			(project "oresat-live-card"
+				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
+					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -22535,6 +23917,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 71.12 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 71.12 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -22670,6 +24063,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 55.88 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45ed60bd-b6d8-4682-ac85-f57dc336feef")
 		)
@@ -22752,6 +24156,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 68.58 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 68.58 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -22884,6 +24299,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 100.33 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85adbb3d-40d8-49e1-8d2e-97ae51afca89")
 		)
@@ -22966,6 +24392,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 312.42 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 312.42 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -23132,6 +24569,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 334.01 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 334.01 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23310,7 +24758,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 179.07 165.1 0)
+		(at 184.15 165.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23320,7 +24768,7 @@
 		(dnp no)
 		(uuid "b5a61ba8-78fa-493e-9a05-6a62a0cfecde")
 		(property "Reference" "R94"
-			(at 173.99 162.814 90)
+			(at 179.07 162.814 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23331,7 +24779,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 176.022 162.814 90)
+			(at 181.102 162.814 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23342,7 +24790,7 @@
 			)
 		)
 		(property "Footprint" "oresat-passives:0603-C-NOSILK"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23353,7 +24801,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23364,7 +24812,7 @@
 			)
 		)
 		(property "Description" "10 kOhms ±1% 0.1W, 1/10W Chip Resistor 0603 (1608 Metric) Automotive AEC-Q200 Thick Film"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23375,7 +24823,7 @@
 			)
 		)
 		(property "MPN" "RMCF0603FT10K0"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23386,7 +24834,7 @@
 			)
 		)
 		(property "DPN" "RMCF0603FT10K0CT-ND"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23397,7 +24845,7 @@
 			)
 		)
 		(property "MFR" "Stackpole Electronics"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23408,7 +24856,18 @@
 			)
 		)
 		(property "DIS" "DigiKey"
-			(at 179.07 165.1 0)
+			(at 184.15 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 184.15 165.1 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23621,6 +25080,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 130.81 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f60dec42-95a7-4d48-9d19-cacc89700dbd")
 		)
@@ -23736,6 +25206,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 229.87 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 229.87 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -23889,6 +25370,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 256.54 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f07b2c7f-6390-44b5-9f66-34a2c2420a36")
 		)
@@ -24006,6 +25498,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 119.38 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 119.38 104.14 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24140,6 +25643,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 100.33 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be505191-3a92-4f0f-bce0-ddf4972ec503")
 		)
@@ -24256,6 +25770,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 297.18 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 297.18 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -24468,6 +25993,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 317.5 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc07b9c4-0b48-4e25-aa79-e8b65399f0b8")
 		)
@@ -24602,6 +26138,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 93.98 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f52ab214-a228-47f8-90e1-91554deef3db")
 		)
@@ -24612,6 +26159,83 @@
 			(project "oresat-live-card"
 				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
 					(reference "R72")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 160.02 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c4e3ef20-e5e2-40d4-a0de-307bd135234f")
+		(property "Reference" "#PWR0130"
+			(at 160.02 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8bb16501-5ee4-4bf3-bb21-89b2b188fd4f")
+		)
+		(instances
+			(project "oresat-live-card"
+				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -24684,6 +26308,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 147.32 130.81 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 147.32 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -24807,6 +26442,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 250.19 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 250.19 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24941,6 +26587,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 308.61 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "78eed453-e989-4495-ae4a-51cc2c7654ee")
 		)
@@ -25054,6 +26711,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 215.9 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 215.9 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -25210,6 +26878,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 347.98 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc84a4a6-a8bc-4186-bc0a-93699a778384")
 		)
@@ -25325,6 +27004,17 @@
 			)
 		)
 		(property "DIS" "Digikey"
+			(at 100.33 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 100.33 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -25460,6 +27150,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 100.33 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "506ba1a3-46f1-4b73-b635-0f6bf95c05a4")
 		)
@@ -25575,6 +27276,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 364.49 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 364.49 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -25710,6 +27422,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 71.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a66a5f79-4120-4178-84d5-8b23626ac9b5")
 		)
@@ -25823,6 +27546,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 241.3 224.79 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 241.3 224.79 90)
 			(hide yes)
 			(show_name no)
@@ -25958,6 +27692,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 283.21 39.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7805bfe4-976c-478c-9f91-7fe3dadbc03e")
 		)
@@ -26040,6 +27785,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 397.51 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 397.51 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -26250,6 +28006,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 198.12 219.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "78a0231a-fbc5-47da-831b-e587b4ae81cb")
 		)
@@ -26366,6 +28133,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 240.03 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 240.03 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -26501,6 +28279,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 379.73 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b87a2365-dec2-4fec-824c-6ba0bb1ddecf")
 		)
@@ -26616,6 +28405,17 @@
 			)
 		)
 		(property "MPN" "MIC842LYC5-TR"
+			(at 125.73 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 125.73 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -26760,6 +28560,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 81.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f03d340-b67c-4730-bf7b-e6f6095b91c1")
 		)
@@ -26885,6 +28696,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 358.14 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "911cd737-d651-4e16-be8c-b3082265543a")
 		)
@@ -26902,17 +28724,17 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 219.71 44.45 0)
+		(at 223.52 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e07c4213-bf47-4bf6-ac7b-5980bff4d734")
 		(property "Reference" "C44"
-			(at 221.742 43.942 0)
+			(at 225.552 43.942 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26923,7 +28745,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 221.742 45.974 0)
+			(at 225.552 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26934,7 +28756,7 @@
 			)
 		)
 		(property "Footprint" "oresat-passives:0805-C-NOSILK"
-			(at 233.68 46.482 0)
+			(at 237.49 46.482 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26945,7 +28767,7 @@
 			)
 		)
 		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRT21BC71E106KE13-01.pdf"
-			(at 219.71 44.45 0)
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26956,7 +28778,7 @@
 			)
 		)
 		(property "Description" "10 µF ±10% 25V Ceramic Capacitor X7S 0805 (2012 Metric)"
-			(at 219.71 44.45 0)
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26967,7 +28789,7 @@
 			)
 		)
 		(property "MPN" "GRT21BC71E106KE13K"
-			(at 219.71 44.45 0)
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26978,7 +28800,7 @@
 			)
 		)
 		(property "DPN" "490-GRT21BC71E106KE13KCT-ND"
-			(at 219.71 44.45 0)
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26989,7 +28811,7 @@
 			)
 		)
 		(property "MFR" "Murata Electronics"
-			(at 219.71 44.45 0)
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27000,7 +28822,18 @@
 			)
 		)
 		(property "DIS" "DigiKey"
-			(at 219.71 44.45 0)
+			(at 223.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 223.52 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27135,6 +28968,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 250.19 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "04933943-c563-455b-86cf-8540a55c39da")
 		)
@@ -27160,7 +29004,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "e15f12d5-7783-4355-b60d-99990ba20d8c")
 		(property "Reference" "C84"
 			(at 339.852 43.942 0)
@@ -27252,6 +29096,17 @@
 		)
 		(property "DIS" "DigiKey"
 			(at 345.44 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 345.44 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27386,6 +29241,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 86.36 196.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b3d191f3-0efe-4242-afd1-3cacefef36b8")
 		)
@@ -27468,6 +29334,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 92.71 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 92.71 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -27591,6 +29468,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 130.81 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 130.81 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -27726,6 +29614,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 195.58 105.41 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45cfe569-9e9f-412b-ba1c-00bf155324cb")
 		)
@@ -27808,6 +29707,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 313.69 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 313.69 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -27930,6 +29840,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 251.46 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 251.46 222.25 0)
 			(hide yes)
 			(show_name no)
@@ -28140,6 +30061,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 334.01 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "909ecdf0-88ad-4d1d-93ca-90cc09e88fb9")
 		)
@@ -28276,6 +30208,17 @@
 			)
 		)
 		(property "DIS" "DigiKey"
+			(at 81.28 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 81.28 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -28488,6 +30431,17 @@
 				)
 			)
 		)
+		(property "Distributor" ""
+			(at 86.36 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "702f8b4f-1f66-4232-8b2c-0e4504d97ee2")
 		)
@@ -28583,7 +30537,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.71 49.53 0)
+		(at 223.52 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28593,7 +30547,7 @@
 		(dnp no)
 		(uuid "f799ad71-153a-4fce-ae8d-bcedc1a7e6ba")
 		(property "Reference" "#PWR14"
-			(at 219.71 55.88 0)
+			(at 223.52 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28604,7 +30558,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.71 53.34 0)
+			(at 223.52 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28614,7 +30568,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.71 49.53 0)
+			(at 223.52 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28625,7 +30579,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.71 49.53 0)
+			(at 223.52 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28636,7 +30590,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 49.53 0)
+			(at 223.52 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28730,6 +30684,142 @@
 			(project "oresat-live-card"
 				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
 					(reference "#VPD2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 337.82 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f856a27a-5e2a-41cf-a939-66edebfa8971")
+		(property "Reference" "C102"
+			(at 335.026 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "100n"
+			(at 335.026 46.228 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "oresat-passives:0603-C-NOSILK"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://search.kemet.com/download/specsheet/C0603C104K5RACAUTO"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "0.1 µF ±10% 50V Ceramic Capacitor X7R 0603 (1608 Metric)"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C0603C104K5RACAUTO"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DPN" "399-6856-1-ND"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFR" "KEMET"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DIS" "DigiKey"
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
+			(at 337.82 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "703fdebd-854a-4fc4-9924-81a1156cd8ae")
+		)
+		(pin "2"
+			(uuid "b9aa6b1f-059b-4886-9221-75080aad7d63")
+		)
+		(instances
+			(project "oresat-live-card"
+				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/800b750c-a739-41c9-892a-b7b25d00c873"
+					(reference "C102")
 					(unit 1)
 				)
 			)
@@ -28879,6 +30969,17 @@
 			)
 		)
 		(property "DIS" ""
+			(at 316.23 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Distributor" ""
 			(at 316.23 80.01 0)
 			(hide yes)
 			(show_name no)
