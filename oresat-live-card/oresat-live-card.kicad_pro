@@ -91,7 +91,7 @@
           ""
         ],
         [
-          "clearance|173286000|97076000|109e6f73-ede3-4678-9562-a4fe6ee4711b|9248f478-fd2d-4549-92c4-82902c22c798",
+          "clearance|173286000|96911000|9248f478-fd2d-4549-92c4-82902c22c798|d3670d67-6e5b-4aab-bbe9-6ab0b6c5d4d1",
           ""
         ],
         [
@@ -869,7 +869,7 @@
         "microvia_drill": 0.1,
         "name": "RF-50-max",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.38,
         "tuning_profile": "",
@@ -887,13 +887,22 @@
         "microvia_drill": 0.1,
         "name": "RF-50-min",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.38,
         "tuning_profile": "",
         "via_diameter": 0.4572,
         "via_drill": 0.254,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "name": "emmc-lines",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "tuning_profile": "",
+        "wire_width": 5
       }
     ],
     "meta": {
@@ -1033,6 +1042,10 @@
       {
         "netclass": "RF-50-min",
         "pattern": "*AR9271_RX"
+      },
+      {
+        "netclass": "emmc-lines",
+        "pattern": "*EMMC_*"
       }
     ]
   },
@@ -1282,6 +1295,16 @@
     "meta": {
       "version": 0
     },
-    "tuning_profiles_impedance_geometric": []
+    "tuning_profiles_impedance_geometric": [
+      {
+        "enable_time_domain_tuning": true,
+        "layer_entries": [],
+        "profile_name": "emmc",
+        "target_impedance": 0.0,
+        "type": 0,
+        "via_overrides": [],
+        "via_prop_delay": 0
+      }
+    ]
   }
 }
