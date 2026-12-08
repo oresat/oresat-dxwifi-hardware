@@ -2498,6 +2498,12 @@
 		(uuid "a9faa831-d463-4370-a1bf-15759a1abb18")
 	)
 	(junction
+		(at 293.37 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b0936078-e77c-422c-9040-298241e7968b")
+	)
+	(junction
 		(at 215.9 154.94)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2643,7 +2649,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.56 111.76) (xy 295.91 111.76)
+			(xy 289.56 111.76) (xy 293.37 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3163,6 +3169,16 @@
 	)
 	(wire
 		(pts
+			(xy 293.37 111.76) (xy 298.45 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b59debe0-1623-46d6-a6a5-008485cd2381")
+	)
+	(wire
+		(pts
 			(xy 234.95 149.86) (xy 234.95 151.13)
 		)
 		(stroke
@@ -3527,7 +3543,7 @@
 	)
 	(hierarchical_label "TX_TO_SWITCH"
 		(shape output)
-		(at 295.91 111.76 0)
+		(at 298.45 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3798,6 +3814,84 @@
 			(project "oresat-live-card"
 				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/05da2a2f-8aac-4f69-92b0-4622cd97ee54"
 					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "oresat-misc:Test-Point-RF-Probe-Stripline")
+		(at 293.37 111.76 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1159d8a3-0c52-4203-b4a5-4fbb162adafd")
+		(property "Reference" "TP34"
+			(at 291.592 114.554 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" ""
+			(at 285.75 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "oresat-misc:TestPoint_RF_Probe"
+			(at 283.21 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special test point symbol for RF3B-BC2.0 3 needle RFspring probe"
+			(at 286.004 111.506 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52e3e6a4-6852-4c3d-a54e-655407f442f1")
+		)
+		(instances
+			(project "oresat-live-card"
+				(path "/748bdd2d-da0a-4240-ba60-0bf881d2ec56/05da2a2f-8aac-4f69-92b0-4622cd97ee54"
+					(reference "TP34")
 					(unit 1)
 				)
 			)
@@ -6983,7 +7077,7 @@
 		(dnp no)
 		(uuid "bd54717e-b8d2-45a9-99ed-51feda2c9d13")
 		(property "Reference" "TP4"
-			(at 138.176 114.046 90)
+			(at 137.922 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
